@@ -1,0 +1,89 @@
+/* Local fonts keep the pages readable without a connection. */
+@font-face{font-family:DM;src:url(DMSans_400Regular.ttf);font-display:swap}
+@font-face{font-family:DM;src:url(DMSans_700Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Fraunces;src:url(Fraunces_400Regular.ttf);font-display:swap}
+
+body { font-family: DM, Arial, sans-serif; color: #152e46; background: #fcfcfa; line-height: 1.6; }
+.container { max-width: 1160px; width: 90%; }
+a { color: #1a506e; text-underline-offset: 4px; }
+a:hover, .menu a:hover { color: #a53f20; }
+a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px solid #db6941; outline-offset: 5px; }
+h1, h2, .brand { font-family: Fraunces, Georgia, serif; letter-spacing: -.045em; font-weight: 400; }
+h2 { font-size: clamp(2.2rem, 4vw, 3.1rem); line-height: 1.06; margin-bottom: 1.15rem; }
+.masthead { background: white; border-bottom: 1px solid #e4e9ee; }
+.masthead nav { min-height: 79px; }
+.brand, .menu a { color: #152e46; text-decoration: none; }
+.brand { display: flex; gap: 10px; align-items: center; font-size: 1.65rem; }
+.menu { display: flex; align-items: center; gap: clamp(18px, 3vw, 40px); }
+.menu a { padding: 6px 0; font-weight: 700; font-size: .97rem; }
+.menu [aria-current] { text-decoration: underline 2px solid #ce5e39; text-underline-offset: 8px; }
+.kicker { font-size: .82rem; font-weight: 700; color: #a33d22; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 1rem; }
+
+/* A gradient keeps the text readable over the sunset. */
+.hero { isolation: isolate; position: relative; display: flex; align-items: center; min-height: clamp(480px, 40vw, 620px); padding: 76px 0; color: white; background: #132a4b; }
+.mountain, .hero::after { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 55% 60%; z-index: -2; }
+.hero::after { content: ""; background: linear-gradient(90deg,rgba(7,24,49,.9),rgba(9,28,60,.66) 36%,rgba(14,27,60,.04) 78%),linear-gradient(0deg, #09163480, transparent 24%); z-index: -1; }
+.hero .kicker { color: #ffccb5; }
+.hero h1 { font-size: clamp(5rem, 9vw, 8.2rem); line-height: .98; margin-bottom: 1.5rem; }
+.intro { font-size: clamp(1.12rem, 1.6vw, 1.35rem); max-width: 30rem; line-height: 1.5; margin-bottom: 2rem; }
+.btn { font-weight: 700; border-radius: 5px; padding: .78rem 1.32rem; }
+.btn-light { color: #152e46; }
+.location { font-size: .87rem; position: absolute; bottom: 18px; right: 4%; }
+.section { padding-block: clamp(48px, 6vw, 82px); }
+details { border-top: 1px solid #c8d3dd; padding: 20px 0; }
+details:last-child { border-bottom: 1px solid #c8d3dd; }
+summary { display: flex; align-items: center; gap: 15px; font-size: 1.22rem; font-weight: 700; line-height: 1.3; }
+summary::-webkit-details-marker { display: none; }
+summary small { color: #496077; font-weight: 400; font-size: .92rem; margin-left: auto; }
+summary::after { content: "+"; width: 1.1rem; color: #933917; }
+details[open] summary::after { content: "−"; }
+details p { color: #425468; margin: .9rem 0 .35rem; max-width: 61ch; }
+.soccer-feature { background: #e8f1ee; }
+.soccer-feature .kicker, .soccer-feature a { color: #185340; font-weight: 700; }
+.soccer-feature img { width: 100%; height: 310px; object-fit: cover; }
+footer { padding-block: 24px; border-top: 1px solid #cbd4de; }
+.credits { font-size: .83rem; margin: 14px 0 0; color: #495d6d; }
+
+/* Print-friendly résumé */
+.resume { max-width: 1020px; margin-block: 60px; }
+.title-row, .resume h3 { display: flex; gap: 10px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.title-row { padding-bottom: 28px; border-bottom: 3px solid #143657; }
+.title-row h1 { font-size: clamp(3.6rem,7vw,5.5rem); line-height: 1; }
+.subtitle { font-size: 1.15rem; margin-bottom: .5rem; }
+.resume section { margin: 0; padding: 30px 0; border-bottom: 1px solid #c5d0d8; }
+.resume section > * { padding: 0; }
+.resume section:last-child { border: 0; }
+.resume h2 { font-size: 1.85rem; }
+.resume h3 { font-weight: 700; font-size: 1.2rem; margin-bottom: 5px; line-height: 1.35; }
+.resume small { color: #85412c; font-size: .93rem; font-weight: 700; }
+.resume section p { margin-bottom: 5px; }
+.resume p + h3 { margin-top: 23px; }
+.resume ul { margin: 10px 0 0; padding-left: 1.15rem; }
+@media (max-width: 640px) {
+  .container { width: 94%; }
+  .masthead nav { flex-direction: column; padding-block: 12px 16px; }
+  .menu { justify-content: space-between; width: 100%; gap: 5px; }
+  .menu a { font-size: .91rem; }
+  .hero::after { background: linear-gradient(90deg, #081b37de, #0d224d72),linear-gradient(0deg,#07162faa, transparent); }
+  .hero { padding: 60px 0 80px; }
+  .hero h1 { font-size: 4.7rem; }
+  summary { gap: 8px; font-size: 1.05rem; }
+  summary small { font-size: .85rem; }
+  .resume { margin-block: 32px; }
+  .resume h3 { flex-direction: column; align-items: start; gap: 4px; }
+  .soccer-feature img { height: 230px; }
+}
+@media print {
+  @page { margin: 0.55in; }
+  .masthead, footer, button.btn { display: none !important; }
+  body { font-size: 10.5pt; line-height: 1.35; background: white; }
+  .resume { width: 100%; margin: 0; padding: 0; }
+  .resume .title-row { padding-bottom: 8pt; }
+  .resume h1 { font-size: 34pt; }
+  .resume h2 { font-size: 16pt; width: 23%; }
+  .resume .col-md-9 { width: 77%; }
+  .resume section { padding: 12pt 0; break-inside: avoid; }
+  .resume h3 { font-size: 12pt; }
+  .resume p + h3 { margin-top: 10pt; }
+  .resume .subtitle, .resume small { font-size: 10pt; }
+}

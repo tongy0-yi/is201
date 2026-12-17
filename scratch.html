@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, noarchive">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>On the Left Wing | Tong Yi</title>
+  <link rel="icon" href="ball.svg">
+  <link rel="stylesheet" href="soccer.css">
+</head>
+<body id="top">
+  <!-- This page uses its own layout and stylesheet. -->
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="logo" href="#top"><img src="ball.svg" width="35" height="35" alt="">Touchline</a>
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Résumé</a>
+        <a href="scratch.html" aria-current="page">Soccer</a>
+        <a href="app.html">Wing Lab</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="cover">
+      <div class="intro">
+        <p class="tag">Soccer notes by Tong Yi</p>
+        <h1>On the<br><em>left wing.</em></h1>
+        <p>I play on the left, but my stronger foot is my right. I love cutting inside to shoot. The hard part is knowing when to try something else.</p>
+        <a class="play" href="app.html">Play Wing Lab</a>
+      </div>
+      <div class="photo">
+        <img src="wing.jpg" width="1350" height="1012" alt="A player controlling a soccer ball between two cleats on grass">
+      </div>
+    </div>
+
+    <!-- These three links jump to sections of this page. -->
+    <div class="chapters">
+      <nav class="wrap" aria-label="Soccer sections">
+        <a href="#moves">Three options</a>
+        <a href="#video">Skill video</a>
+        <a href="#map">Shot map</a>
+      </nav>
+    </div>
+
+    <section class="wrap split" id="moves">
+      <div class="question">
+        <p class="tag">Before the first touch</p>
+        <h2>Where’s the space?</h2>
+        <p>Before the ball gets to me, I check the defender’s feet and look for a teammate. Here are the three options I think about.</p>
+        <a href="app.html">Try six match situations</a>
+      </div>
+      <div class="choices">
+        <ol>
+          <li>Cut inside
+            <ul>
+              <li>Look for the defender moving toward the sideline.</li>
+              <li>Push the ball across their body onto my right foot.</li>
+            </ul>
+          </li>
+          <li>Go down the line
+            <ul>
+              <li>If the defender blocks the middle, take the space outside.</li>
+              <li>Look up for a low pass back to the penalty spot.</li>
+            </ul>
+          </li>
+          <li>Play a quick pass
+            <ul>
+              <li>When two players close me down, find the free teammate.</li>
+              <li>Run behind the first defender for the return pass.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="video">
+      <div class="wrap split">
+        <div class="question">
+          <p class="tag">Watch the defender</p>
+          <h2>The first step</h2>
+          <p>Watch one move at half speed. Which way does the defender lean before the winger changes direction?</p>
+          <a href="https://www.youtube.com/watch?v=xkBr-VAaj94" target="_blank" rel="noopener">Watch Unisport on YouTube</a>
+        </div>
+        <div class="film">
+          <iframe loading="lazy" title="Unisport tutorial on beating a defender as a winger"
+            src="https://www.youtube.com/embed/xkBr-VAaj94"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="map">
+      <div class="map-heading">
+        <p class="tag">Interactive shot map</p>
+        <h2>Where do shots go in?</h2>
+        <p>Stars are goals. Select a star and compare it with a saved or missed shot. If you were the winger, would you shoot from there or look for a pass?</p>
+        <p class="mobile-tip">Swipe across the chart to see the filters, or turn your phone sideways.</p>
+      </div>
+      <!-- A live Tableau view. The frame can scroll on a narrow phone. -->
+      <div class="chart" tabindex="0" role="region" aria-label="Interactive shot map, scroll sideways on small screens">
+        <iframe loading="lazy" title="Football Shots Map by markstats"
+          src="https://public.tableau.com/views/FootballShotsAttempts/ShotMap?:showVizHome=no&amp;:embed=yes&amp;:toolbar=bottom&amp;:tabs=no"
+          width="820" height="525" allowfullscreen></iframe>
+      </div>
+      <p class="source">Visualization by markstats · Data from Understat ·
+        <a href="https://public.tableau.com/app/profile/mark.r5064/viz/FootballShotsAttempts/ShotMap" target="_blank" rel="noopener">Open on Tableau Public</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>Photo by <a href="https://unsplash.com/photos/a-soccer-player-kicking-a-ball-on-a-green-field-cpTunJLUAxs">Alex Rizzardi</a> on Unsplash</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

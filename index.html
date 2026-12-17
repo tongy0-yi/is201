@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, noarchive">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tong Yi | Student Portfolio</title>
+  <meta name="description" content="Tong Yi’s coursework in accounting and information systems, résumé and soccer projects.">
+  <link rel="icon" href="peaks.svg">
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body id="top">
+  <header class="masthead">
+    <nav class="container d-flex align-items-center justify-content-between" aria-label="Main">
+      <a class="brand" href="index.html"><img src="peaks.svg" width="39" height="32" alt="">Tong Yi</a>
+      <div class="menu">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="resume.html">Résumé</a>
+        <a href="scratch.html">Soccer</a>
+        <a href="app.html">Wing Lab</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="mountain" src="timpanogos.jpg" alt="Sunset on the snowy peaks of Mount Timpanogos in Utah" width="3008" height="2000">
+      <div class="container">
+        <p class="kicker">Brigham Young University</p>
+        <h1>Tong Yi</h1>
+        <p class="intro">I’m a BYU student interested in accounting and audit. I like using code to check the numbers behind a business decision.</p>
+        <a class="btn btn-light" href="resume.html">View my résumé</a>
+      </div>
+      <span class="location">Mount Timpanogos, Utah</span>
+    </section>
+
+    <!-- Open each project to see a specific example. -->
+    <section class="container section" id="work">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <p class="kicker">Coursework</p>
+          <h2>Class projects</h2>
+        </div>
+        <div class="col-lg-8 ps-lg-5">
+          <details open>
+            <summary>Comparing job offers <small>SQL</small></summary>
+            <p>Some companies post many jobs with the same title. When I look at pay by job category, I check the number of postings next to the average. A single high salary can change the picture in a small group.</p>
+          </details>
+          <details>
+            <summary>Screening job listings <small>Excel &amp; VBA</small></summary>
+            <p>My spreadsheet exercise started with 2,500 LinkedIn postings. The goal was to flag jobs that met six conditions and create a short message for each match. One detail I liked was making the sentence work when the experience level was missing.</p>
+          </details>
+          <details>
+            <summary>Tracking remote work <small>Tableau</small></summary>
+            <p>I compared job postings that allowed remote work with those that didn’t. Plotting the quarterly counts on the same scale made it easier to see which group was larger and how both changed over time.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="container pb-5">
+      <div class="row g-0 soccer-feature align-items-center">
+        <div class="col-md-5">
+          <img src="wing.jpg" width="1350" height="1012" loading="lazy" alt="A soccer player taking a close touch on grass">
+        </div>
+        <div class="col-md-7 p-4 p-lg-5">
+          <p class="kicker">Outside class</p>
+          <h2>Playing on the left</h2>
+          <p>I’m right-footed, so I like cutting inside from the left wing. What happens when the defender expects it?</p>
+          <a href="scratch.html">Read my soccer notes</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="container">
+    <div class="d-flex flex-wrap gap-3 justify-content-between"><strong>Tong Yi</strong><a href="#top">Back to top</a></div>
+    <p class="credits">Photos by <a href="https://commons.wikimedia.org/wiki/File:Mount_Timpanogos_at_sunset.jpg">Eric Ward</a> (Mount Timpanogos, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, cropped in the layout) and <a href="https://unsplash.com/photos/a-soccer-player-kicking-a-ball-on-a-green-field-cpTunJLUAxs">Alex Rizzardi</a> (soccer, Unsplash).</p>
+  </footer>
+</body>
+</html>

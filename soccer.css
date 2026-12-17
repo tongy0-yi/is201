@@ -1,0 +1,94 @@
+/* Fonts and main colors */
+@font-face { font-family: DM; src: url(DMSans_400Regular.ttf); font-display: swap; }
+@font-face { font-family: DM; src: url(DMSans_700Bold.ttf); font-weight: bold; font-display: swap; }
+@font-face { font-family: Fraunces; src: url(Fraunces_400Regular.ttf); font-display: swap; }
+@font-face { font-family: Fraunces; src: url(Fraunces_400Regular_Italic.ttf); font-style: italic; font-display: swap; }
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: #112e24;
+  background-color: #f8faf6;
+  font-family: DM, Arial, sans-serif;
+  line-height: 1.6;
+}
+.wrap { width: 88%; max-width: 1140px; margin: 0 auto; }
+h1, h2 { font-family: Fraunces, Georgia, serif; font-weight: normal; letter-spacing: -.045em; }
+h2 { font-size: clamp(2.4rem, 4.3vw, 3.6rem); line-height: 1.05; margin: 0 0 20px; }
+p { margin: 0 0 20px; font-size: 1.1rem; }
+a { color: #16593b; text-underline-offset: 4px; font-weight: bold; }
+a:visited { color: #255845; }
+a:hover { color: #994012; }
+a:focus-visible, .chart:focus-visible { outline: 3px solid #dc7939; outline-offset: 4px; }
+.tag { text-transform: uppercase; letter-spacing: .14em; font-size: .82rem; font-weight: bold; color: #336345; }
+
+/* Site and section navigation */
+header, footer { background: #0e2c23; color: white; }
+header { border-bottom: 1px solid #345146; }
+nav, .foot { display: flex; align-items: center; justify-content: space-between; }
+header nav { min-height: 78px; }
+header a, header a:visited, footer a, footer a:visited { color: white; }
+header a, .chapters a { text-decoration: none; }
+header a:hover, footer a:hover, header [aria-current] { color: #d1fa73; }
+.logo { display: flex; gap: 10px; align-items: center; font-size: 1.43rem; letter-spacing: -.04em; }
+.links { display: flex; gap: 32px; }
+.chapters { position: sticky; top: 0; background-color: #d1fa73; z-index: 5; }
+.chapters nav { justify-content: center; gap: 7vw; padding: 17px 0; }
+.chapters a { color: #102e25; }
+.chapters a:hover { text-decoration: underline; }
+section { scroll-margin-top: 64px; }
+
+/* The introduction and photo share the first row. */
+.cover { display: grid; grid-template-columns: 1fr 1fr; background-color: #12382d; color: white; }
+.intro {
+  position: relative;
+  padding: clamp(54px, 5.7vw, 94px) 6vw clamp(54px, 5.7vw, 94px) max(6vw, (100vw - 1140px) / 2);
+  align-self: center;
+}
+.intro p { max-width: 420px; }
+.intro .tag, h1 em { color: #d1fa73; }
+h1 { font-size: clamp(4.3rem, 7.7vw, 7.8rem); margin: 0 0 26px; line-height: .97; }
+.photo { position: relative; overflow: hidden; }
+.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.play, .play:visited { display: inline-block; margin-top: 8px; background: #d1fa73; color: #102e25; padding: 13px 25px; border-radius: 5px; text-decoration: none; }
+.play:hover { background: white; }
+
+/* Practice notes, video and shot chart */
+.split { display: grid; grid-template-columns: 36% 56%; justify-content: space-between; align-items: start; }
+section { padding: clamp(48px, 6vw, 90px) 0; }
+.choices ol { margin: 0; padding-left: 1.9rem; }
+.choices ol > li { font-size: 1.35rem; font-weight: bold; padding-left: 8px; }
+.choices ol > li + li { border-top: 1px solid #c2d0c8; padding-top: 18px; margin-top: 18px; }
+.choices ol > li::marker { color: #397150; }
+.choices ul { margin-top: 5px; padding-left: 1.1rem; }
+.choices ul li { font-size: 1rem; font-weight: normal; color: #395449; }
+#video { background: #e2ede5; }
+#video .split { align-items: center; }
+iframe { border: 0; display: block; }
+.film iframe { width: 100%; aspect-ratio: 16/9; background: #112d23; }
+.map-heading { max-width: 730px; margin: 0 auto 32px; text-align: center; }
+.chart { overflow: auto; max-width: 850px; margin: auto; background: white; border: 1px solid #c7d5c7; }
+.chart iframe { margin: 0 auto; width: 100%; min-width: 550px; }
+.mobile-tip { display: none; }
+.source { margin: 15px 0 0; text-align: center; font-size: .93rem; }
+.foot { padding: 32px 0; flex-wrap: wrap; gap: 15px; font-size: .95rem; }
+
+@media (max-width: 780px) {
+  .cover, .split { grid-template-columns: 100%; }
+  .split { gap: 36px; }
+  .intro { padding: 44px 6%; }
+  .photo { height: clamp(220px, 57vw, 380px); }
+  .photo img { object-position: center 53%; }
+  header nav { flex-direction: column; gap: 12px; padding: 15px 0; }
+  .links { width: 100%; justify-content: space-between; gap: 4px; font-size: .93rem; }
+  .chapters nav { justify-content: space-between; gap: 3px; width: 92%; font-size: .88rem; }
+  h1 { font-size: clamp(3.9rem, 14vw, 5.7rem); }
+  .map-heading { text-align: left; }
+}
+@media (max-width: 640px) {
+  .mobile-tip { display: block; font-size: .94rem; color: #285842; margin-top: 1rem; }
+  .chart iframe { zoom: .84; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
